@@ -1,0 +1,10 @@
+﻿<Window x:Class="Industrial_FlowCtrl_Kit_Demo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:kit="clr-namespace:Industrial_FlowCtrl_Kit;assembly=IndustrialFlowCtrlKit"
+        Title="流程设计器演示"
+        Width="1200"
+        Height="760"
+        WindowStartupLocation="CenterScreen">
+    <kit:FlowDesigner Document="{Binding Document}" />
+</Window>
